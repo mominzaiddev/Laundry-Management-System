@@ -108,3 +108,6 @@ Add your 3-minute screen recording link here.
 
 Ashraf Power Laundry
 
+## Project Demo
+
+[Watch Project Demo](https://drive.google.com/file/d/1KRktEH2_AFO571win9L4LLJYbaFeDN_x/view?usp=sharing)
