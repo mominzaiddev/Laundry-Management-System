@@ -1,0 +1,73 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  width: 100%;
+  min-height: 100%;
+}
+
+body {
+  min-width: 320px;
+  margin: 0;
+}
+
+#root {
+  max-width: none;
+  padding: 0;
+}
+
+/* Payment and Damage Management */
+
+.payment-card {
+  margin-bottom: 20px;
+}
+
+.payment-card h3 {
+  margin-bottom: 15px;
+  color: #172b4d;
+}
+
+.payment-card p {
+  margin: 8px 0;
+  color: #555;
+}
+
+.payment-input-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 18px;
+}
+
+.payment-input-row input,
+.payment-input-row select {
+  padding: 11px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  min-width: 150px;
+  flex: 1;
+}
+
+.payment-card {
+  padding: 24px;
+}
+
+.payment-card strong {
+  color: #172b4d;
+}
+
+@media (max-width: 768px) {
+  .payment-input-row {
+    flex-direction: column;
+  }
+
+  .payment-input-row input,
+  .payment-input-row select {
+    width: 100%;
+  }
+}
