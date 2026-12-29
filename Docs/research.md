@@ -1,6 +1,6 @@
-# Research – Ashraf Power Laundry
+Research – Ashraf Power Laundry
 
-## 1. Problem Identified
+1. Problem Identified
 
 Ashraf Power Laundry is a local laundry business.
 
@@ -10,19 +10,19 @@ The owner needs a simple way to manage laundry orders and calculate bills.
 
 I decided to build a Laundry Management System to make these tasks easier.
 
-## 2. Existing Solutions
+2. Existing Solutions
 
-### Solution 1: Paper Register
+Solution 1: Paper Register
 A paper register can be used to record customer names, clothes and order amounts.
 
 **Limitation:** Calculations and searching old orders may require extra manual work.
 
-### Solution 2: Spreadsheet
+Solution 2: Spreadsheet
 A spreadsheet can store customer details, orders and payment records.
 
 **Limitation:** It requires manual data entry and calculations.
 
-## 3. Why I Built This Tool
+3. Why I Built This Tool
 
 I built a simple Laundry Management System for Ashraf Power Laundry.
 
@@ -30,7 +30,7 @@ The application helps manage customers, orders, clothes quantity, bills and paym
 
 I also created a Python analysis tool that reads real order data from a CSV file and calculates total orders, clothes and revenue.
 
-## 4. Research Sources
+4. Research Sources
 
 Add notes here after actually reading these two sources:
 
