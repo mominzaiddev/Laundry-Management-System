@@ -1,0 +1,21 @@
+﻿Order,Customer,Clothes,Quantity,Total
+ORD001,Customer,3 Pant,3,45
+ORD002,Customer,2 Pant 4 Shirt,6,90
+ORD003,Customer,3 Pant 2 Shirt,5,75
+ORD004,Customer,3 Shirt,3,45
+ORD005,Customer,4 Shirt,4,60
+ORD006,Customer,4 Pant,4,60
+ORD007,Customer,1 Shirt,1,15
+ORD008,Customer,2 Shirt,2,30
+ORD009,Customer,7 Shirt 7 Pant,14,210
+ORD010,Customer,5 Shirt,5,75
+ORD011,Customer,3 Pant,3,45
+ORD012,Customer,2 Pant 3 Shirt,5,75
+ORD013,Customer,4 Pant 4 Shirt,8,120
+ORD014,Customer,3 Shirt,3,45
+ORD015,Customer,1 Shirt,1,15
+ORD016,Customer,1 Pant 1 Shirt,2,30
+ORD017,Customer,1 Pant 1 Shirt,2,30
+ORD018,Customer,2 Pant,2,30
+ORD019,Customer,4 Shirt,4,60
+ORD020,Customer,1 Pant 1 Shirt,2,30
