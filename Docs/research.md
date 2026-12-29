@@ -1,25 +1,55 @@
-AFZ2797132
+# Research – Ashraf Power Laundry
 
-S13171O8C1010261200022
+## 1. Problem Identified
 
+Ashraf Power Laundry is a local laundry business.
 
+Managing customer orders, clothes quantity, prices and payments can become difficult when records are maintained manually.
 
-🚀 My personal portfolio is live!
+The owner needs a simple way to manage laundry orders and calculate bills.
 
-After graduating with a BSc IT, I've been learning Full Stack Development, and I built this portfolio to bring my skills, projects and contact details together in one place.
+I decided to build a Laundry Management System to make these tasks easier.
 
-✨ What's inside:
-- Skills across Frontend, Database, Troubleshooting and Tools
-- Featured projects with live demos and GitHub links
-- Smooth animations and a clean, responsive design
-- Quick ways to contact me: email, LinkedIn and GitHub
+## 2. Existing Solutions
 
-🛠️ Built with: HTML, CSS, JavaScript
-☁️ Deployed on: Netlify
+### Solution 1: Paper Register
+A paper register can be used to record customer names, clothes and order amounts.
 
-🔗 Live: https://mominzaid-portfolio.netlify.app/
-💻 GitHub: https://github.com/mominzaiddev
+**Limitation:** Calculations and searching old orders may require extra manual work.
 
-I'd love to hear your feedback on the design and content. If you know of any entry-level openings in Software Development or QA, feel free to reach out! 🙌
+### Solution 2: Spreadsheet
+A spreadsheet can store customer details, orders and payment records.
 
-#Portfolio #WebDevelopment #FullStackDeveloper #JavaScript #HTML #CSS #Fresher #OpenToWork #Mumbai
+**Limitation:** It requires manual data entry and calculations.
+
+## 3. Why I Built This Tool
+
+I built a simple Laundry Management System for Ashraf Power Laundry.
+
+The application helps manage customers, orders, clothes quantity, bills and payment records.
+
+I also created a Python analysis tool that reads real order data from a CSV file and calculates total orders, clothes and revenue.
+
+## 4. Research Sources
+
+Add notes here after actually reading these two sources:
+
+1. IRS – Why Should I Keep Records?
+   https://www.irs.gov/businesses/small-businesses-self-employed/why-should-i-keep-records
+
+2. Cleanworko – Laundry Management Software
+   https://www.cleanworko.com/
+
+For each source, write three lines explaining what you learned and how it relates to your project.
+
+**Source 1: IRS – Why Should I Keep Records?**
+
+1. I learned that maintaining business records is important for tracking income and expenses.
+2. Good records help business owners understand their business progress and financial condition.
+3. This is related to my project because Ashraf Power Laundry needs to track customer orders, bills and payments.
+
+**Source 2: Cleanworko – Laundry Management Software**
+
+1. I learned that laundry management software can help manage customer orders and garment details.
+2. It provides features like billing, payment tracking, order status and business reports.
+3. This helped me understand which features are useful for a laundry shop. I used some of these ideas while building my Laundry Management System.
